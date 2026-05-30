@@ -1,1 +1,7 @@
-int main(){}
+#import <iostream>
+int main(int argc, char* argv[]){
+
+ 
+	std::cout << "Hello World" << std::endl;
+
+}
